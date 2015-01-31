@@ -14,7 +14,7 @@ All test files are located in `pyDive/test` following the naming convention `tes
 def test_NewTest(init_pyDive):
     # your code ...
 ```
-`init_pyDive` makes sure that pyDive is initialized before this function is called.
+`init_pyDive` makes sure that pyDive is initialized before this function is called. There can be multiple test functions in one test file.
 
 ## How to update User Documentation
 
