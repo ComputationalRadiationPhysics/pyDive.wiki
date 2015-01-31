@@ -20,7 +20,7 @@ def test_NewTest(init_pyDive):
 
 The compiled user documentation is located at the *gh-pages* branch. It is built by the [Sphinx tool](http://sphinx-doc.org). The *reStructuredText* source files and the Sphinx config-file `conf.py` can be found in `docs`.
 
-### Build and publish procedure
+#### Build and publish procedure
 
 Clone *gh-pages* branch:
 ```
@@ -45,6 +45,6 @@ git commit
 git push
 ```
 
-### Policies
+#### Policies
 * Prefer placing your docs in *docstrings* instead of \*.rst files directly when possible. This helps developers to update them quickly and gives IDEs the chance to display a help message. *docstrings* should especially be used for package, module and interface descriptions.
 * Don't forget to build the pdf version!
