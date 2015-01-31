@@ -46,5 +46,5 @@ git push
 ```
 
 ### Policies
-* Prefer placing your docs in *docstrings* instead of \*.rst files directly. This helps developers to update them quickly and gives IDEs the chance to display a help message. *docstrings* should especially be used for package, module and interface descriptions.
+* Prefer placing your docs in *docstrings* instead of \*.rst files directly when possible. This helps developers to update them quickly and gives IDEs the chance to display a help message. *docstrings* should especially be used for package, module and interface descriptions.
 * Don't forget to build the pdf version!
