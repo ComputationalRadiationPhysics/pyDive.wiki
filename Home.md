@@ -1,18 +1,8 @@
 Welcome to the pyDive wiki!
 
+## Quick Start
 
-These a just some notes from a discussion with @Heikman.
-
-modules needed
-```python
-
-```
-
-
-how to start ipython parallel session:
-```bash
-# 4 cores
-# mpi is a directory with config files (should be set up by admin)
-# ~/.ipython/profile_mpi -> change ipcluster_config.py
-ipcluster start -n 4 --profile=mpi &
-```
+| User Documentation | Maintainer Documentation |
+|:------------------:|:------------------------:|
+| [[images/block.png]] | [[images/pencil.png]] |
+| [pyDive](http://computationalradiationphysics.github.io/pyDive) / [Quick Start](http://computationalradiationphysics.github.io/pyDive/start.html) / [Tutorials](http://computationalradiationphysics.github.io/pyDive/tutorial.html) | [[Maintainer Documentation|Maintainer Documentation]] |
