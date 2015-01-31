@@ -10,7 +10,7 @@ We collect administrative tasks and policies here.
 pyDive uses the [py.test](http://pytest.org) framework for testing. To execute tests see [run tests](http://computationalradiationphysics.github.io/pyDive/start.html#run-tests).
 
 All test files are located in `pyDive/test` following the naming convention `test_<name-of-test>.py`. To create a new test file copy this code into the empty file:
-```
+```python
 def test_NewTest(init_pyDive):
     # your code ...
 ```
