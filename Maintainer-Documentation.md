@@ -18,7 +18,7 @@ def test_NewTest(init_pyDive):
 
 ## How to update User Documentation
 
-The compiled user documentation is located in the *gh-pages* branch. It is built by the [Sphinx tool](http://sphinx-doc.org). The *reStructuredText* source files and the Sphinx config-file `conf.py` can be found in `docs`.
+The compiled user documentation is located at the *gh-pages* branch. It is built by the [Sphinx tool](http://sphinx-doc.org). The *reStructuredText* source files and the Sphinx config-file `conf.py` can be found in `docs`.
 
 ### Build and publish procedure
 
