@@ -5,6 +5,12 @@ You are here: [[Home|Home]] > Maintainer Documentation
 Welcome to the pyDive Maintainer section of our wiki!
 We collect administrative tasks and policies here.
 
+## Release Workflow and Branching Model
+
+![](http://nvie.com/img/git-model@2x.png)
+
+Taken from Vincent Driessen's [nvie.com blog post](http://nvie.com/posts/a-successful-git-branching-model/).
+
 ## How to create new tests
 
 pyDive uses the [py.test](http://pytest.org) framework for testing. To execute tests see [run tests](http://computationalradiationphysics.github.io/pyDive/start.html#run-tests).
